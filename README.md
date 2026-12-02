@@ -20,5 +20,6 @@ python3 -m http.server 8080
 ## Arquivos
 
 - `index.html`, `styles.css`: a página.
+- `orcamento.js`: wizard de orçamento. Envia por POST JSON para `data-endpoint` (no `.wizard` do `index.html`); sem endpoint, abre o e-mail do visitante com a mensagem pronta para `data-email`.
 - `assets/`: logos gerados a partir de `../criacao/logo_esr.png`, favicon e imagem de compartilhamento.
 - `CNAME`, `.nojekyll`, `robots.txt`, `sitemap.xml`, `404.html`: configuração do Pages.
